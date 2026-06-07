@@ -1,0 +1,2 @@
+# MacroPad
+MacroPad hardware project
